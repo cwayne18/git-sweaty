@@ -57847,6 +57847,27 @@
       "subtype": "Workout",
       "type": "GymCardio",
       "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 13,
+      "subtype": "Workout",
+      "type": "GymCardio",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 14,
+      "subtype": "Walk",
+      "type": "WalkHike",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 10,
+      "subtype": "Walk",
+      "type": "WalkHike",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -111074,6 +111095,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 7503.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            21205703704
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2342.0
         }
       },
       "Ride": {
@@ -113873,11 +113903,29 @@
           "distance": 859.7,
           "elevation_gain": 6.0,
           "moving_time": 584.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            21206190326
+          ],
+          "count": 1,
+          "distance": 1698.9,
+          "elevation_gain": 16.0,
+          "moving_time": 1174.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            21215529982
+          ],
+          "count": 1,
+          "distance": 1694.2,
+          "elevation_gain": 19.0,
+          "moving_time": 1067.0
         }
       }
     }
   },
-  "generated_at": "2026-12-02T12:56:17.112871+00:00",
+  "generated_at": "2026-12-03T17:03:11.547163+00:00",
   "other_bucket": "OtherSports",
   "type_meta": {
     "GymCardio": {
