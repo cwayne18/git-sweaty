@@ -57868,6 +57868,48 @@
       "subtype": "Walk",
       "type": "WalkHike",
       "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 10,
+      "subtype": "Elliptical",
+      "type": "GymCardio",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 12,
+      "subtype": "Workout",
+      "type": "GymCardio",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 8,
+      "subtype": "Workout",
+      "type": "GymCardio",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 9,
+      "subtype": "Walk",
+      "type": "WalkHike",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 10,
+      "subtype": "Workout",
+      "type": "GymCardio",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 15,
+      "subtype": "Elliptical",
+      "type": "GymCardio",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -111104,6 +111146,27 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2342.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            21216367968,
+            21218247416
+          ],
+          "count": 2,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 12423.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            21226590057,
+            21229902972,
+            21230287635
+          ],
+          "count": 3,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 23904.0
         }
       },
       "Ride": {
@@ -113921,11 +113984,20 @@
           "distance": 1694.2,
           "elevation_gain": 19.0,
           "moving_time": 1067.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            21226837954
+          ],
+          "count": 1,
+          "distance": 1698.4,
+          "elevation_gain": 21.0,
+          "moving_time": 1333.0
         }
       }
     }
   },
-  "generated_at": "2026-12-03T17:03:11.547163+00:00",
+  "generated_at": "2026-12-04T22:22:21.714109+00:00",
   "other_bucket": "OtherSports",
   "type_meta": {
     "GymCardio": {
