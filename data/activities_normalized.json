@@ -91001,5 +91001,27 @@
     "start_date_local": "2026-12-04T15:48:56Z",
     "type": "GymCardio",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": 21239891561,
+    "moving_time": 4650.0,
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-05T10:06:32Z",
+    "type": "GymCardio",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": 21242517089,
+    "moving_time": 12888.0,
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-05T12:53:10Z",
+    "type": "GymCardio",
+    "year": 2026
   }
 ]
