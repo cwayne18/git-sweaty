@@ -58372,6 +58372,20 @@
       "subtype": "Elliptical",
       "type": "GymCardio",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 10,
+      "subtype": "Elliptical",
+      "type": "GymCardio",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 12,
+      "subtype": "Workout",
+      "type": "GymCardio",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -111850,6 +111864,16 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 4945.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            21476105238,
+            21476648534
+          ],
+          "count": 2,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 6100.0
         }
       },
       "Ride": {
@@ -114797,7 +114821,7 @@
       }
     }
   },
-  "generated_at": "2026-12-25T20:26:22.567550+00:00",
+  "generated_at": "2026-12-26T19:18:16.557766+00:00",
   "other_bucket": "OtherSports",
   "type_meta": {
     "GymCardio": {
