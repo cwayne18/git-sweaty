@@ -91815,5 +91815,60 @@
     "start_date_local": "2026-12-28T10:46:31Z",
     "type": "WalkHike",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 1617.2,
+    "elevation_gain": 15.0,
+    "id": 21510395187,
+    "moving_time": 964.0,
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-29T09:30:46Z",
+    "type": "WalkHike",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": 21511084541,
+    "moving_time": 2555.0,
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-29T09:53:22Z",
+    "type": "GymCardio",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": 21512537787,
+    "moving_time": 4657.0,
+    "raw_type": "Elliptical",
+    "start_date_local": "2026-12-29T11:13:54Z",
+    "type": "GymCardio",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": 21514122532,
+    "moving_time": 3373.0,
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-29T14:04:44Z",
+    "type": "GymCardio",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": 21514542077,
+    "moving_time": 1986.0,
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-29T15:16:14Z",
+    "type": "GymCardio",
+    "year": 2026
   }
 ]
