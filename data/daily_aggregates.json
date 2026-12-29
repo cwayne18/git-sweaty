@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:28:05.463565+00:00",
+  "generated_at": "2026-12-29T00:05:27.881312+00:00",
   "years": {
     "2015": {
       "Ride": {
@@ -53489,12 +53489,23 @@
         },
         "2026-12-27": {
           "activity_ids": [
-            21488738007
+            21488738007,
+            21489528183,
+            21490249332
+          ],
+          "count": 3,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 12739.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            21499624361
           ],
           "count": 1,
           "distance": 0.0,
           "elevation_gain": 0.0,
-          "moving_time": 4939.0
+          "moving_time": 4571.0
         }
       },
       "Ride": {
@@ -56447,6 +56458,15 @@
           "distance": 1690.9,
           "elevation_gain": 20.0,
           "moving_time": 1041.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            21499626576
+          ],
+          "count": 1,
+          "distance": 1181.3,
+          "elevation_gain": 13.0,
+          "moving_time": 722.0
         }
       }
     }
