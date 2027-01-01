@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:13:59.679121+00:00",
+  "generated_at": "2027-01-01T21:36:56.623843+00:00",
   "years": {
     "2015": {
       "Ride": {
@@ -56517,6 +56517,20 @@
           "distance": 1690.5,
           "elevation_gain": 16.0,
           "moving_time": 977.0
+        }
+      }
+    },
+    "2027": {
+      "GymCardio": {
+        "2027-01-01": {
+          "activity_ids": [
+            21546514940,
+            21549391554
+          ],
+          "count": 2,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 13200.0
         }
       }
     }
